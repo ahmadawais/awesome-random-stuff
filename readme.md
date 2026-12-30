@@ -3,6 +3,7 @@
 > A running log of interesting discoveries from the web by [Ahmad Awais](https://x.com/MrAhmadAwais) using [Gitmark](https://github.com/ahmadawais/gitmark).
 
 ### December 29, 2026
+- [coreplanelabs/cloudflare-patterns: Open-source architecture patterns for Cloudflare: diagram, deployable code, and how each breaks in production](https://github.com/coreplanelabs/cloudflare-patterns)
 - [Cloudflare Patterns: Workers, Durable Objects and Queues examples you can deploy](https://cloudflarepatterns.com/) — Open-source Cloudflare Workers examples and architecture patterns. Use them to ship complex applications on the Cloudflare Developer Platform, fast.
 
 ### November 15, 2026
